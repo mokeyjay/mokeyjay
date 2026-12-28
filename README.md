@@ -10,10 +10,10 @@
 
 ### 最新文章
 <!-- BLOG-POST-LIST:START -->
-* [11](https://mok.moe/p/9aza)
-* [测试](https://mok.moe/p/sk4c)
-* [2024 年度十大照片](https://mok.moe/p/2024-photos)
-* [2024 年度总结](https://mok.moe/p/2024-summary)
-* [记一次全麻胃肠镜检查](https://mok.moe/p/9sg5)
+* [博客的船新版本正式上线啦！](https://mok.moe/p/new-blog)
+* [Laravel 功能测试中发起多次请求（经过自定义 Guard）时的坑](https://www.mokeyjay.com/archives/3313)
+* [Laravel 功能测试中设置请求 Cookie 的方法](https://www.mokeyjay.com/archives/3301)
+* [老博客迁移上云（kubernetes）全过程 + 踩坑实录](https://www.mokeyjay.com/archives/3256)
+* [让我虚惊一场的 PDF “XSS 漏洞”](https://www.mokeyjay.com/archives/3242)
 <!-- BLOG-POST-LIST:END -->
 **查看更多：[mok.moe](https://mok.moe).**
