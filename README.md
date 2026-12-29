@@ -10,10 +10,10 @@
 
 ### 最新文章
 <!-- BLOG-POST-LIST:START -->
-* [博客的船新版本正式上线啦！](https://mok.moe/p/new-blog)
-* [Laravel 功能测试中发起多次请求（经过自定义 Guard）时的坑](https://www.mokeyjay.com/archives/3313)
-* [Laravel 功能测试中设置请求 Cookie 的方法](https://www.mokeyjay.com/archives/3301)
-* [老博客迁移上云（kubernetes）全过程 + 踩坑实录](https://www.mokeyjay.com/archives/3256)
-* [让我虚惊一场的 PDF “XSS 漏洞”](https://www.mokeyjay.com/archives/3242)
+* [新手汽车露营和观星踩坑实录](https://mok.moe/p/gn3x)
+* [CoStrict Router —— 第三方 CoStrict 接口转发工具](https://mok.moe/p/costrict-router)
+* [写在壁纸包十周年的沉思](https://mok.moe/p/ten-years-of-wallpaper-a-reflection)
+* [2025 年度十大照片](https://mok.moe/p/2025-photos)
+* [2025 年度总结](https://mok.moe/p/2025-summary)
 <!-- BLOG-POST-LIST:END -->
 **查看更多：[mok.moe](https://mok.moe).**
