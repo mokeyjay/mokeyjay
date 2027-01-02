@@ -10,10 +10,10 @@
 
 ### 最新文章
 <!-- BLOG-POST-LIST:START -->
+* [Token 篝火：订阅额度/Token 用不完？干脆一把火烧掉](https://mok.moe/p/TokenBonfire)
 * [CookieTap：把 Cookie 按你的规则交给 Agent](https://mok.moe/p/cookietap)
 * [magpie 的 modeldial 模型评分排行插件](https://mok.moe/p/magpie-modeldial)
 * [剪驿 ClipBridge：跨网络、自托管的加密剪贴板同步工具](https://mok.moe/p/clipbridge)
 * [签页集 Tabfolio —— 又一款书签新标签页](https://mok.moe/p/tabfolio)
-* [新手汽车露营和观星踩坑实录](https://mok.moe/p/gn3x)
 <!-- BLOG-POST-LIST:END -->
 **查看更多：[mok.moe](https://mok.moe).**
